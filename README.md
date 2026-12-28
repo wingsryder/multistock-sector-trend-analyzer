@@ -2,6 +2,10 @@
 
 A comprehensive web application that analyzes Indian stock market trends across different sectors to identify which sectors are currently trending bullish or bearish using machine learning and technical analysis.
 
+## Screenshot
+
+![Application Screenshot](screenshots/homepage.png)
+
 ## 🚀 Key Features
 
 ### 📊 Data & Market Coverage
